@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="720" viewBox="0 0 1320 720"
+     role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">Jev SkillRouter 研究架构</title>
+  <desc id="description">Jev 根据目标与观测选择基础动作或库中技能。技能执行器连续运行本地步骤，遇到语义判断时按需调用模型，完成或受阻时将控制权交还 Jev。确认技能缺口后，慢模型生成或修订候选，并根据观测在已有环境规则下构造测试场景。执行结果由固定条件判定，通过则入库，失败则反馈给慢模型。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#38536b"/>
+    </marker>
+    <marker id="arrow-pass" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#21614e"/>
+    </marker>
+    <marker id="arrow-feedback" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#a14b34"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Droid Sans Fallback", sans-serif; fill: #192632; }
+      .title { font-size: 30px; font-weight: 700; }
+      .section, .node-title { font-size: 18px; font-weight: 700; }
+      .section { fill: #35546b; }
+      .subtitle, .detail { font-size: 14px; fill: #425464; }
+      .label { font-size: 14px; font-weight: 600; fill: #38536b; }
+      .center { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .fast-panel { fill: #f3f7fb; stroke: #c8d8e7; }
+      .slow-panel { fill: #f2f8f5; stroke: #bfd9cd; }
+      .node { fill: #fff; stroke: #91a5b7; }
+      .decision { fill: #e4eff9; stroke: #6c92b5; }
+      .skill { fill: #e0f1e9; stroke: #6c9d8c; }
+      .flow, .pass, .feedback { fill: none; stroke-width: 1.8; stroke-linejoin: round; }
+      .flow { stroke: #38536b; marker-end: url(#arrow); }
+      .optional { stroke-dasharray: 5 4; }
+      .pass { stroke: #21614e; marker-end: url(#arrow-pass); }
+      .feedback { stroke: #a14b34; marker-end: url(#arrow-feedback); }
+      .pass-text { fill: #21614e; }
+      .feedback-text { fill: #943f29; }
+    </style>
+  </defs>
+
+  <rect width="1320" height="720" fill="#fff"/>
+  <text class="title" x="34" y="53">Jev SkillRouter</text>
+  <text class="subtitle" x="35" y="77">快慢模型研究架构</text>
+
+  <rect class="fast-panel" x="34" y="104" width="729" height="588" rx="13"/>
+  <rect class="slow-panel" x="795" y="104" width="491" height="588" rx="13"/>
+  <text class="section" x="58" y="138">任务路由与执行</text>
+  <text class="section" x="820" y="138">技能生成与验证</text>
+
+  <g class="center" id="nodes">
+    <g id="observation">
+      <rect class="node" x="265" y="141" width="254" height="44" rx="8"/>
+      <text class="node-title" x="392" y="169">任务目标与当前观测</text>
+    </g>
+    <g id="jev">
+      <rect class="decision" x="265" y="206" width="254" height="64" rx="10"/>
+      <text class="node-title" x="392" y="234">Jev 路由 · 快模型</text>
+      <text class="detail" x="392" y="255">选技能、基础动作或上报缺口</text>
+    </g>
+    <g id="basic-action-library">
+      <rect class="node" x="62" y="206" width="135" height="64" rx="8"/>
+      <text class="node-title" x="129.5" y="244">基础动作库</text>
+    </g>
+    <g id="skill-library">
+      <rect class="skill" x="584" y="206" width="146" height="64" rx="8"/>
+      <text class="node-title" x="657" y="244">技能库</text>
+    </g>
+    <g id="skill-executor">
+      <rect class="decision" x="250" y="337" width="481" height="182" rx="10"/>
+      <text class="node-title" x="269" y="366" text-anchor="start">技能执行器</text>
+      <text class="detail end" x="712" y="366">技能可跨多步运行</text>
+      <rect class="node" x="269" y="386" width="184" height="113" rx="8"/>
+      <text class="node-title" x="361" y="425">本地执行</text>
+      <text class="detail" x="361" y="449">运行程序化步骤</text>
+      <text class="detail" x="361" y="472">根据实时观测推进</text>
+      <rect class="node" x="523" y="386" width="189" height="113" rx="8"/>
+      <text class="node-title" x="617.5" y="425">按需模型判断</text>
+      <text class="detail" x="617.5" y="449">确定对象、参数或分支</text>
+      <text class="detail" x="617.5" y="472">初版拟复用快模型</text>
+      <path class="flow optional" d="M453 424H523"/>
+      <text class="label" x="488" y="415">请求</text>
+      <path class="flow optional" d="M523 459H453"/>
+      <text class="label" x="488" y="480">结果</text>
+    </g>
+    <g id="environment">
+      <rect class="node" x="250" y="599" width="481" height="65" rx="8"/>
+      <text class="node-title" x="490.5" y="626">环境</text>
+      <text class="detail" x="490.5" y="649">执行动作并产生新观测</text>
+    </g>
+    <g id="llm">
+      <rect class="skill" x="828" y="203" width="174" height="74" rx="8"/>
+      <text class="node-title" x="915" y="234">慢模型</text>
+      <text class="detail" x="915" y="256">生成或修订技能</text>
+    </g>
+    <g id="create-test-environment">
+      <rect class="node" x="1081" y="203" width="178" height="74" rx="8"/>
+      <text class="node-title" x="1170" y="234">构造测试场景</text>
+      <text class="detail" x="1170" y="256">沿用已有环境规则</text>
+    </g>
+    <g id="create-skill">
+      <rect class="node" x="828" y="352" width="174" height="74" rx="8"/>
+      <text class="node-title" x="915" y="383">候选技能</text>
+      <text class="detail" x="915" y="405">本地步骤与判断节点</text>
+    </g>
+    <g id="test-skill">
+      <rect class="node" x="1081" y="418" width="178" height="92" rx="8"/>
+      <text class="node-title" x="1170" y="448">测试候选技能</text>
+      <text class="detail" x="1170" y="470">运行同一技能流程</text>
+      <text class="detail" x="1170" y="492">按预定义条件判定</text>
+    </g>
+  </g>
+
+  <g class="center" id="connections">
+    <path class="flow" d="M392 185V206"/>
+    <path class="flow" d="M265 238H197"/>
+    <text class="label" x="231" y="228">基础动作</text>
+    <path class="flow" d="M584 250H519"/>
+    <text class="label" x="551.5" y="241">候选</text>
+    <path class="flow" d="M392 270V337"/>
+    <text class="label end" x="382" y="308">启动技能</text>
+    <path class="flow" d="M685 337V308H476V270"/>
+    <text class="label" x="580.5" y="299">完成或受阻 · 最新观测</text>
+    <path class="flow" d="M129.5 270V626H250"/>
+    <path class="flow" d="M250 648H51V163H265"/>
+    <text class="label" x="90" y="552">新观测</text>
+    <path class="flow" d="M361 519V599"/>
+    <text class="label" x="418" y="563">工具或动作</text>
+    <path class="flow" d="M617.5 599V519"/>
+    <text class="label end" x="607.5" y="563">实时观测</text>
+
+    <path class="flow" d="M519 221H546V176H915V203"/>
+    <text class="label" x="684" y="166">技能缺口 · 目标与观测</text>
+    <path class="flow" d="M1002 240H1081"/>
+    <path class="flow" d="M915 277V352"/>
+    <path class="flow" d="M1170 277V418"/>
+    <path class="flow" d="M1002 389H1041V444H1081"/>
+
+    <path class="feedback" d="M1081 487H811V253H828"/>
+    <text class="label feedback-text" x="943" y="477">失败场景与执行结果</text>
+    <path class="pass" d="M1170 510V601H747V238H730"/>
+    <text class="label pass-text" x="959" y="591">测试通过 · 技能入库</text>
+  </g>
+</svg>

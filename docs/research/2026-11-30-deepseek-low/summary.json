@@ -1,0 +1,116 @@
+{
+  "model": "deepseek-flash",
+  "rounds": 3,
+  "groups": {
+    "low": {
+      "cases": 24,
+      "correct_all": 24,
+      "calls": 18,
+      "called_correct": 18,
+      "errors": 0,
+      "goal_reached": 18,
+      "called_median_seconds": 2.7842223685,
+      "called_mean_seconds": 2.876794144055556,
+      "called_min_seconds": 1.442838198,
+      "called_max_seconds": 4.821790723,
+      "tokens": {
+        "input_tokens": 4386,
+        "output_tokens": 7552,
+        "reasoning_tokens": 7405,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4386
+      },
+      "estimated_off_peak_usd": 0.0051890999999999994,
+      "estimated_peak_usd": 0.010378199999999999,
+      "rounds": [
+        {
+          "round": 1,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 2.984580587
+        },
+        {
+          "round": 2,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 2.2183552595
+        },
+        {
+          "round": 3,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 2.7842223685
+        }
+      ]
+    },
+    "high": {
+      "cases": 24,
+      "correct_all": 24,
+      "calls": 18,
+      "called_correct": 18,
+      "errors": 0,
+      "goal_reached": 18,
+      "called_median_seconds": 3.340954539,
+      "called_mean_seconds": 3.6737415925555554,
+      "called_min_seconds": 1.783729548,
+      "called_max_seconds": 6.824717954,
+      "tokens": {
+        "input_tokens": 4386,
+        "output_tokens": 10449,
+        "reasoning_tokens": 10305,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4386
+      },
+      "estimated_off_peak_usd": 0.006927299999999999,
+      "estimated_peak_usd": 0.013854599999999998,
+      "rounds": [
+        {
+          "round": 1,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 4.0585979435
+        },
+        {
+          "round": 2,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 2.6769095195
+        },
+        {
+          "round": 3,
+          "correct_all": 8,
+          "cases": 8,
+          "called_correct": 6,
+          "calls": 6,
+          "called_median_seconds": 3.818499786
+        }
+      ]
+    }
+  },
+  "relative_reduction": {
+    "called_median_latency": 0.16663865491167051,
+    "output_tokens": 0.27725141161833666,
+    "reasoning_tokens": 0.2814167879670063,
+    "estimated_cost": 0.25092027196743316
+  },
+  "pricing": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "off_peak_usd_per_million": {
+      "input_cache_hit": 0.003,
+      "input_cache_miss": 0.15,
+      "output": 0.6
+    },
+    "peak_multiplier": 2,
+    "actual_bill_verified": false
+  }
+}

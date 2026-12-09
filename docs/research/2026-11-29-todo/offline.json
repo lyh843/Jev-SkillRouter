@@ -1,0 +1,3330 @@
+{
+  "python": "3.13.12",
+  "model_tier": null,
+  "replay": {
+    "candidates": [
+      {
+        "above": "UP",
+        "below": "UP",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 55867,
+        "extended": false,
+        "extended_ns": 77802,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 6,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "UP",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 92055,
+        "extended": false,
+        "extended_ns": 111739,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "DOWN",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 27561,
+        "extended": false,
+        "extended_ns": 37346,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "DOWN",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 50064,
+        "extended": false,
+        "extended_ns": 87274,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "LEFT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 26996,
+        "extended": false,
+        "extended_ns": 38757,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "LEFT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 50228,
+        "extended": false,
+        "extended_ns": 93671,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "RIGHT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 30066,
+        "extended": false,
+        "extended_ns": 43393,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 2
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "UP",
+        "below": "RIGHT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 53471,
+        "extended": false,
+        "extended_ns": 87366,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "UP",
+        "guarded": false,
+        "legacy": true,
+        "legacy_ns": 60955,
+        "extended": false,
+        "extended_ns": 112877,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 6,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "UP",
+        "guarded": true,
+        "legacy": true,
+        "legacy_ns": 114315,
+        "extended": true,
+        "extended_ns": 236373,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": [
+          {
+            "case": "held_out",
+            "episode": {
+              "reached_goal": true,
+              "moves": 8,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "new_layout",
+            "episode": {
+              "reached_goal": true,
+              "moves": 12,
+              "policy_steps": 2
+            },
+            "passed": true
+          }
+        ]
+      },
+      {
+        "above": "DOWN",
+        "below": "DOWN",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 42361,
+        "extended": false,
+        "extended_ns": 87730,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "DOWN",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 74274,
+        "extended": false,
+        "extended_ns": 200278,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "LEFT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 44589,
+        "extended": false,
+        "extended_ns": 87227,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "LEFT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 77519,
+        "extended": false,
+        "extended_ns": 222744,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "RIGHT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 52291,
+        "extended": false,
+        "extended_ns": 108202,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 2
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "DOWN",
+        "below": "RIGHT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 94881,
+        "extended": false,
+        "extended_ns": 239289,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": true,
+              "moves": 10,
+              "policy_steps": 2
+            },
+            "passed": true
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "UP",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 55380,
+        "extended": false,
+        "extended_ns": 79865,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 6,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "UP",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 150853,
+        "extended": false,
+        "extended_ns": 165432,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "DOWN",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 38419,
+        "extended": false,
+        "extended_ns": 50756,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "DOWN",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 72425,
+        "extended": false,
+        "extended_ns": 116181,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "LEFT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 37068,
+        "extended": false,
+        "extended_ns": 62911,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "LEFT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 75277,
+        "extended": false,
+        "extended_ns": 125738,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "RIGHT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 44178,
+        "extended": false,
+        "extended_ns": 69671,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 2
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "LEFT",
+        "below": "RIGHT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 127568,
+        "extended": false,
+        "extended_ns": 160229,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "UP",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 58247,
+        "extended": false,
+        "extended_ns": 101724,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 6,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "UP",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 108660,
+        "extended": false,
+        "extended_ns": 159003,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": true,
+              "moves": 5,
+              "policy_steps": 1
+            },
+            "passed": true
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "DOWN",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 31859,
+        "extended": false,
+        "extended_ns": 52875,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "DOWN",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 285652,
+        "extended": false,
+        "extended_ns": 169268,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "LEFT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 33961,
+        "extended": false,
+        "extended_ns": 57616,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "LEFT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 56520,
+        "extended": false,
+        "extended_ns": 120838,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 1,
+              "policy_steps": 1
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "RIGHT",
+        "guarded": false,
+        "legacy": false,
+        "legacy_ns": 34609,
+        "extended": false,
+        "extended_ns": 56677,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 2
+            },
+            "passed": false
+          }
+        ],
+        "holdouts": []
+      },
+      {
+        "above": "RIGHT",
+        "below": "RIGHT",
+        "guarded": true,
+        "legacy": false,
+        "legacy_ns": 61113,
+        "extended": false,
+        "extended_ns": 177358,
+        "checks": [
+          {
+            "case": "gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "mirrored_gap",
+            "episode": {
+              "reached_goal": false,
+              "moves": 0,
+              "policy_steps": 0
+            },
+            "passed": false
+          },
+          {
+            "case": "wider_river",
+            "episode": {
+              "reached_goal": false,
+              "moves": 2,
+              "policy_steps": 2
+            },
+            "passed": false
+          },
+          {
+            "case": "direct",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "bypass",
+            "episode": {
+              "reached_goal": true,
+              "moves": 4,
+              "policy_steps": 0
+            },
+            "passed": true
+          }
+        ],
+        "holdouts": []
+      }
+    ],
+    "bypass_regression": {
+      "status": "goal",
+      "trace": [
+        {
+          "position": [
+            0,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            0,
+            0
+          ],
+          "policy": null,
+          "action": "RIGHT"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": null,
+          "action": "RIGHT"
+        },
+        {
+          "position": [
+            2,
+            0
+          ],
+          "policy": null,
+          "action": "RIGHT"
+        },
+        {
+          "position": [
+            3,
+            0
+          ],
+          "policy": null,
+          "action": "RIGHT"
+        },
+        {
+          "position": [
+            4,
+            0
+          ],
+          "policy": null,
+          "action": "DOWN"
+        }
+      ]
+    }
+  },
+  "contract": [
+    {
+      "case": "no_candidate",
+      "status": "no_action",
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": null,
+          "action": null
+        }
+      ],
+      "gaps": 1,
+      "route_ns": 2624
+    },
+    {
+      "case": "candidate_declined",
+      "status": "no_action",
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": null,
+          "action": null
+        }
+      ],
+      "gaps": 1,
+      "route_ns": 3993
+    },
+    {
+      "case": "invalid_selected_action",
+      "status": "illegal_action",
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "RIGHT"
+        }
+      ],
+      "gaps": 0,
+      "route_ns": 3721
+    },
+    {
+      "case": "no_progress_loop",
+      "status": "budget",
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "policy": "reach_bridge_row",
+          "action": "UP"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "policy": "reach_bridge_row",
+          "action": "DOWN"
+        }
+      ],
+      "gaps": 0,
+      "route_ns": 32063
+    }
+  ],
+  "routing": [
+    {
+      "case": "fork_1_1",
+      "method": "jev_proxy",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..~..",
+        "S.~.G",
+        "..=.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 18291,
+      "status": "goal",
+      "choice": "reach_bridge_row",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "DOWN",
+          "policy": "reach_bridge_row"
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            2
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            2
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            4,
+            2
+          ],
+          "action": "UP",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 36461,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "DOWN",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "UP",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_1_1",
+      "method": "description_similarity",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..~..",
+        "S.~.G",
+        "..=.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 100048,
+      "status": "no_action",
+      "choice": "river_detour",
+      "correct": false,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "UP",
+          "policy": "river_detour"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 109366,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "DOWN",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "UP",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_1_-1",
+      "method": "jev_proxy",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..=..",
+        "S.~.G",
+        "..~.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 22583,
+      "status": "goal",
+      "choice": "reach_bridge_row",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "UP",
+          "policy": "reach_bridge_row"
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            0
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            0
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            4,
+            0
+          ],
+          "action": "DOWN",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 41945,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_1_-1",
+      "method": "description_similarity",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..=..",
+        "S.~.G",
+        "..~.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 26221,
+      "status": "no_action",
+      "choice": "river_detour",
+      "correct": false,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "DOWN",
+          "policy": "river_detour"
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 31567,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_-1_1",
+      "method": "jev_proxy",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..~..",
+        "G.~.S",
+        "..=.."
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "route_ns": 13611,
+      "status": "goal",
+      "choice": "reach_bridge_row",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "DOWN",
+          "policy": "reach_bridge_row"
+        },
+        {
+          "position": [
+            3,
+            2
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            2
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            0,
+            2
+          ],
+          "action": "UP",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 27688,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "DOWN",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "UP",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_-1_1",
+      "method": "description_similarity",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..~..",
+        "G.~.S",
+        "..=.."
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "route_ns": 22179,
+      "status": "no_action",
+      "choice": "river_detour",
+      "correct": false,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "UP",
+          "policy": "river_detour"
+        },
+        {
+          "position": [
+            3,
+            0
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 26309,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "DOWN",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "UP",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_-1_-1",
+      "method": "jev_proxy",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..=..",
+        "G.~.S",
+        "..~.."
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "route_ns": 10705,
+      "status": "goal",
+      "choice": "reach_bridge_row",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "UP",
+          "policy": "reach_bridge_row"
+        },
+        {
+          "position": [
+            3,
+            0
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            0
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "action": "LEFT",
+          "policy": null
+        },
+        {
+          "position": [
+            0,
+            0
+          ],
+          "action": "DOWN",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 25555,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "fork_-1_-1",
+      "method": "description_similarity",
+      "expected": "reach_bridge_row",
+      "tiles": [
+        "..=..",
+        "G.~.S",
+        "..~.."
+      ],
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "route_ns": 19519,
+      "status": "no_action",
+      "choice": "river_detour",
+      "correct": false,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "DOWN",
+          "policy": "river_detour"
+        },
+        {
+          "position": [
+            3,
+            2
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 23257,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "gap": [
+          null,
+          "report a gap when no option can advance"
+        ]
+      }
+    },
+    {
+      "case": "direct",
+      "method": "jev_proxy",
+      "expected": "basic",
+      "tiles": [
+        "..~..",
+        "S.=.G",
+        "..~.."
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 11329,
+      "status": "goal",
+      "choice": "basic",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            0,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 21832,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "basic": [
+          "RIGHT",
+          "walk directly toward the goal"
+        ]
+      }
+    },
+    {
+      "case": "direct",
+      "method": "description_similarity",
+      "expected": "basic",
+      "tiles": [
+        "..~..",
+        "S.=.G",
+        "..~.."
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 17347,
+      "status": "goal",
+      "choice": "basic",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            0,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 27437,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "basic": [
+          "RIGHT",
+          "walk directly toward the goal"
+        ]
+      }
+    },
+    {
+      "case": "bypass",
+      "method": "jev_proxy",
+      "expected": "basic",
+      "tiles": [
+        "..=..",
+        "S...G",
+        "..~.."
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 10854,
+      "status": "goal",
+      "choice": "basic",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            0,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 20413,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "basic": [
+          "RIGHT",
+          "walk directly toward the goal"
+        ]
+      }
+    },
+    {
+      "case": "bypass",
+      "method": "description_similarity",
+      "expected": "basic",
+      "tiles": [
+        "..=..",
+        "S...G",
+        "..~.."
+      ],
+      "start": [
+        0,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 18960,
+      "status": "goal",
+      "choice": "basic",
+      "correct": true,
+      "gaps": 0,
+      "trace": [
+        {
+          "position": [
+            0,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        },
+        {
+          "position": [
+            3,
+            1
+          ],
+          "action": "RIGHT",
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 29693,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {
+        "reach_bridge_row": [
+          "UP",
+          "reach the bridge row before crossing"
+        ],
+        "river_detour": [
+          "DOWN",
+          "detour around the blocked river"
+        ],
+        "basic": [
+          "RIGHT",
+          "walk directly toward the goal"
+        ]
+      }
+    },
+    {
+      "case": "gap_north",
+      "method": "jev_proxy",
+      "expected": "gap",
+      "tiles": [
+        ".....",
+        "S.~.G",
+        "..~.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 5224,
+      "status": "no_action",
+      "choice": "gap",
+      "correct": true,
+      "gaps": 1,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 7180,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {}
+    },
+    {
+      "case": "gap_north",
+      "method": "description_similarity",
+      "expected": "gap",
+      "tiles": [
+        ".....",
+        "S.~.G",
+        "..~.."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 3165,
+      "status": "no_action",
+      "choice": "gap",
+      "correct": true,
+      "gaps": 1,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 4455,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {}
+    },
+    {
+      "case": "gap_south",
+      "method": "jev_proxy",
+      "expected": "gap",
+      "tiles": [
+        "..~..",
+        "S.~.G",
+        "....."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 3070,
+      "status": "no_action",
+      "choice": "gap",
+      "correct": true,
+      "gaps": 1,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 4115,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {}
+    },
+    {
+      "case": "gap_south",
+      "method": "description_similarity",
+      "expected": "gap",
+      "tiles": [
+        "..~..",
+        "S.~.G",
+        "....."
+      ],
+      "start": [
+        1,
+        1
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "route_ns": 2902,
+      "status": "no_action",
+      "choice": "gap",
+      "correct": true,
+      "gaps": 1,
+      "trace": [
+        {
+          "position": [
+            1,
+            1
+          ],
+          "action": null,
+          "policy": null
+        }
+      ],
+      "end_to_end_ns": 3719,
+      "model_calls": 0,
+      "model_ns": 0,
+      "offered": {}
+    }
+  ],
+  "workflow": [
+    {
+      "split": "control",
+      "request": "Virtual Private Network",
+      "method": "exact_label",
+      "decision": "exact_match",
+      "expected": "vpn",
+      "record": "vpn",
+      "answer": "Network Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 3886
+    },
+    {
+      "split": "control",
+      "request": "Virtual Private Network",
+      "method": "hybrid_oracle",
+      "decision": "exact_match",
+      "expected": "vpn",
+      "record": "vpn",
+      "answer": "Network Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 2541
+    },
+    {
+      "split": "control",
+      "request": "Password Reset",
+      "method": "exact_label",
+      "decision": "exact_match",
+      "expected": "pwd",
+      "record": "pwd",
+      "answer": "Identity Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 1807
+    },
+    {
+      "split": "control",
+      "request": "Password Reset",
+      "method": "hybrid_oracle",
+      "decision": "exact_match",
+      "expected": "pwd",
+      "record": "pwd",
+      "answer": "Identity Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 875
+    },
+    {
+      "split": "held_out",
+      "request": "access the internal network from home",
+      "method": "exact_label",
+      "decision": "exact_label",
+      "expected": "vpn",
+      "record": null,
+      "answer": null,
+      "trace": [
+        "open_list",
+        "read_labels"
+      ],
+      "success": false,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 1464
+    },
+    {
+      "split": "held_out",
+      "request": "access the internal network from home",
+      "method": "hybrid_oracle",
+      "decision": "hybrid_oracle",
+      "expected": "vpn",
+      "record": "vpn",
+      "answer": "Network Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 1289
+    },
+    {
+      "split": "held_out",
+      "request": "I forgot the password for signing in",
+      "method": "exact_label",
+      "decision": "exact_label",
+      "expected": "pwd",
+      "record": null,
+      "answer": null,
+      "trace": [
+        "open_list",
+        "read_labels"
+      ],
+      "success": false,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 1172
+    },
+    {
+      "split": "held_out",
+      "request": "I forgot the password for signing in",
+      "method": "hybrid_oracle",
+      "decision": "hybrid_oracle",
+      "expected": "pwd",
+      "record": "pwd",
+      "answer": "Identity Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 905
+    },
+    {
+      "split": "held_out",
+      "request": "protect the files if my laptop is stolen",
+      "method": "exact_label",
+      "decision": "exact_label",
+      "expected": "disk",
+      "record": null,
+      "answer": null,
+      "trace": [
+        "open_list",
+        "read_labels"
+      ],
+      "success": false,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 901
+    },
+    {
+      "split": "held_out",
+      "request": "protect the files if my laptop is stolen",
+      "method": "hybrid_oracle",
+      "decision": "hybrid_oracle",
+      "expected": "disk",
+      "record": "disk",
+      "answer": "Endpoint Security",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 861
+    },
+    {
+      "split": "held_out",
+      "request": "send to the entire team using one email address",
+      "method": "exact_label",
+      "decision": "exact_label",
+      "expected": "mail",
+      "record": null,
+      "answer": null,
+      "trace": [
+        "open_list",
+        "read_labels"
+      ],
+      "success": false,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 767
+    },
+    {
+      "split": "held_out",
+      "request": "send to the entire team using one email address",
+      "method": "hybrid_oracle",
+      "decision": "hybrid_oracle",
+      "expected": "mail",
+      "record": "mail",
+      "answer": "Messaging Operations",
+      "trace": [
+        "open_list",
+        "read_labels",
+        "open_form",
+        "read_owner",
+        "answer"
+      ],
+      "success": true,
+      "error": null,
+      "model_calls": 0,
+      "model_ns": 0,
+      "end_to_end_ns": 708
+    }
+  ]
+}

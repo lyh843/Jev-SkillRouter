@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="582" viewBox="0 0 1200 582"
+     role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">Jev SkillRouter 快慢模型架构</title>
+  <desc id="description">Gridworld 原型逐步选择并执行动作。找不到下一步时，记录目标和观测并结束当局。两局之间生成候选 policy，经回放验证后注册，供后续任务使用。</desc>
+  <defs>
+    <marker id="arrow-fast" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#28547b"/>
+    </marker>
+    <marker id="arrow-slow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#286c59"/>
+    </marker>
+    <marker id="arrow-gap" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#a14b34"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", "Droid Sans Fallback", sans-serif; fill: #192632; }
+      .title { font-size: 32px; font-weight: 700; }
+      .subtitle, .detail, .note { font-size: 14px; fill: #425464; }
+      .section { font-size: 19px; font-weight: 700; }
+      .node-title { font-size: 17px; font-weight: 700; }
+      .label { font-size: 13px; font-weight: 600; }
+      .center { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .fast-panel { fill: #f3f7fb; stroke: #c8d8e7; }
+      .slow-panel { fill: #f2f8f5; stroke: #bfd9cd; }
+      .node { fill: #fff; stroke: #94a8ba; }
+      .fast-node { fill: #e4eff9; stroke: #6c92b5; }
+      .slow-node { fill: #e0f1e9; stroke: #6c9d8c; }
+      .gap-node { fill: #fff6f0; stroke: #b67e6d; }
+      .fast-line, .slow-line, .gap-line { fill: none; stroke-width: 1.7; stroke-linejoin: round; }
+      .fast-line { stroke: #28547b; marker-end: url(#arrow-fast); }
+      .slow-line { stroke: #286c59; marker-end: url(#arrow-slow); }
+      .gap-line { stroke: #a14b34; marker-end: url(#arrow-gap); }
+      .optional { stroke-dasharray: 4 3; }
+      .fast-text { fill: #28547b; }
+      .slow-text { fill: #286c59; }
+      .gap-text { fill: #913e29; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="582" fill="#fff"/>
+  <text class="title" x="36" y="53">Jev SkillRouter · 快慢模型架构</text>
+  <text class="subtitle" x="37" y="79">当前 Gridworld 原型</text>
+
+  <g id="runtime">
+    <rect class="fast-panel" x="36" y="101" width="1128" height="211" rx="13"/>
+    <text class="section fast-text" x="60" y="134">执行循环 · 每步决策</text>
+    <text class="note end" x="1140" y="134">离线与快模型故障时使用本地选择器</text>
+
+    <g class="center">
+      <g id="environment">
+        <rect class="node" x="60" y="177" width="188" height="90" rx="8"/>
+        <text class="node-title" x="154" y="206">网格环境</text>
+        <text class="detail" x="154" y="228">检查并执行动作</text>
+        <text class="detail" x="154" y="249">产生下一次观测</text>
+      </g>
+      <g id="router">
+        <rect class="node" x="340" y="177" width="225" height="90" rx="8"/>
+        <text class="node-title" x="452.5" y="206">Router</text>
+        <text class="detail" x="452.5" y="228">筛选适用且未完成的 policy</text>
+        <text class="detail" x="452.5" y="249">调用 step 或尝试基础动作</text>
+      </g>
+      <g id="selector">
+        <rect class="node" x="665" y="177" width="216" height="90" rx="8"/>
+        <text class="node-title" x="773" y="206">选择器</text>
+        <text class="detail" x="773" y="228">联调时检查动作合法性</text>
+        <text class="detail" x="773" y="249">根据选项数量决定是否调用</text>
+      </g>
+      <g id="fast-model">
+        <rect class="fast-node" x="973" y="177" width="167" height="90" rx="8"/>
+        <text class="node-title" x="1056.5" y="206">快模型</text>
+        <text class="detail" x="1056.5" y="228">仅在联调中启用</text>
+        <text class="detail" x="1056.5" y="249">从给定选项中择一</text>
+      </g>
+      <path class="fast-line" d="M248 222H340"/>
+      <text class="label fast-text" x="294" y="211">目标 · 观测</text>
+      <path class="fast-line" d="M565 211H665"/>
+      <text class="label fast-text" x="615" y="200">候选 policy</text>
+      <path class="fast-line" d="M665 239H565"/>
+      <text class="label fast-text" x="615" y="259">选择 / 回退</text>
+      <path class="fast-line optional" d="M881 211H973"/>
+      <text class="label fast-text" x="927" y="200">多项可行</text>
+      <path class="fast-line optional" d="M973 239H881"/>
+      <text class="label fast-text" x="927" y="259">选项名</text>
+      <path class="fast-line" d="M410 267V300H154V267"/>
+      <text class="label fast-text" x="282" y="291">单步动作</text>
+    </g>
+  </g>
+
+  <g id="synthesis">
+    <rect class="slow-panel" x="36" y="370" width="1128" height="196" rx="13"/>
+    <text class="section slow-text" x="60" y="401">策略补充 · 两局之间</text>
+    <text class="note end" x="1140" y="401">由演示程序同步处理 · 队列和库均在内存中</text>
+
+    <g class="center">
+      <g id="gap-queue">
+        <rect class="gap-node" x="60" y="421" width="188" height="89" rx="8"/>
+        <text class="node-title" x="154" y="450">缺口队列</text>
+        <text class="detail" x="154" y="472">CoverageGap</text>
+        <text class="detail" x="154" y="493">记录目标和观测</text>
+      </g>
+      <g id="generator">
+        <rect class="slow-node" x="305" y="421" width="184" height="89" rx="8"/>
+        <text class="node-title" x="397" y="450">候选生成器</text>
+        <text class="detail" x="397" y="472">联调时慢模型生成动作表</text>
+        <text class="detail" x="397" y="493">离线时使用固定规则</text>
+      </g>
+      <g id="candidate">
+        <rect class="node" x="545" y="421" width="171" height="89" rx="8"/>
+        <text class="node-title" x="630.5" y="450">候选 policy</text>
+        <text class="detail" x="630.5" y="472">解析为受支持的规则</text>
+        <text class="detail" x="630.5" y="493">applies · finished · step</text>
+      </g>
+      <g id="replay">
+        <rect class="node" x="773" y="421" width="157" height="89" rx="8"/>
+        <text class="node-title" x="851.5" y="450">回放验证</text>
+        <text class="detail" x="851.5" y="472">原例和镜像用策略达标</text>
+        <text class="detail" x="851.5" y="493">直路成功且未介入</text>
+      </g>
+      <g id="library">
+        <rect class="slow-node" x="988" y="421" width="152" height="89" rx="8"/>
+        <text class="node-title" x="1064" y="450">Policy 库</text>
+        <text class="detail" x="1064" y="472">按名称注册</text>
+        <text class="detail" x="1064" y="493">后续任务复用</text>
+      </g>
+      <path class="slow-line" d="M248 466H305"/>
+      <path class="slow-line" d="M489 466H545"/>
+      <path class="slow-line" d="M716 466H773"/>
+      <path class="slow-line" d="M930 466H988"/>
+      <text class="label slow-text" x="959" y="455">通过</text>
+      <path class="gap-line" d="M851.5 510V530"/>
+      <text class="label gap-text" x="851.5" y="549">未通过 · 候选不入库</text>
+    </g>
+  </g>
+
+  <g id="cross-episode-flow" class="center">
+    <path class="gap-line" d="M495 267V335H48V466H60"/>
+    <text class="label gap-text" x="271.5" y="327">无可用下一步 · 上报缺口并结束当局</text>
+    <path class="slow-line" d="M1140 466H1152V353H541V267"/>
+    <text class="label slow-text" x="846.5" y="345">读取已注册的 policy</text>
+  </g>
+</svg>

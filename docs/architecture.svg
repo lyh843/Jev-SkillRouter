@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="107.3mm" viewBox="0 0 1040 620"
+     role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">Jev SkillRouter architecture with confidence-gated skill calls</title>
+  <desc id="description">Jev returns a choice, its native confidence, and the probabilities of all options. A skill choice at or above the confidence threshold goes to the skill executor. Below the threshold, the top-ranked skill, its source environment, and the current task context go to the slow LLM for adaptation review. An explicit gap choice sends the current task context for new skill synthesis. Execution-based tests check prior and current scenarios and new variants using existing environment rules and fixed acceptance checks. Failure traces return to the slow LLM. Passing skills enter the library with a name, description, body, and source environment.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#36485b"/>
+    </marker>
+    <marker id="arrow-pass" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#28624e"/>
+    </marker>
+    <marker id="arrow-fail" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#96542f"/>
+    </marker>
+    <style>
+      text { font-family: "Nimbus Sans", Helvetica, Arial, sans-serif; fill: #172331; }
+      .heading { font-size: 20px; font-weight: 700; }
+      .title { font-size: 18px; font-weight: 700; }
+      .detail, .label { font-size: 16px; fill: #36485b; }
+      .center { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .runtime-panel { fill: #fafbfd; stroke: #cbd4df; }
+      .synthesis-panel { fill: #fdfbf8; stroke: #d9cfc2; }
+      .rule { stroke: #d8dde3; stroke-width: 1; }
+      .runtime-title { fill: #254d72; }
+      .synthesis-title { fill: #754323; }
+      .node { fill: #fff; stroke: #8391a1; }
+      .router { fill: #e5eef8; stroke: #507ba5; }
+      .gate { fill: #e5eef8; stroke: #507ba5; stroke-width: 1.6; }
+      .executor { fill: #edf3fa; stroke: #7896b4; }
+      .library { fill: #e9f2ed; stroke: #689782; }
+      .generator { fill: #f7ebdc; stroke: #ad845e; }
+      .wire { fill: none; stroke: #36485b; stroke-width: 1.65; stroke-linejoin: round; }
+      .arrow { marker-end: url(#arrow); }
+      .optional { stroke-dasharray: 5 4; }
+      .pass { stroke: #28624e; marker-end: url(#arrow-pass); }
+      .fail { stroke: #96542f; marker-end: url(#arrow-fail); }
+      .pass-label { fill: #28624e; }
+      .fail-label { fill: #864825; }
+    </style>
+  </defs>
+
+  <rect width="1040" height="620" fill="#fff"/>
+  <rect class="runtime-panel" x="10" y="10" width="580" height="600" rx="7"/>
+  <rect class="synthesis-panel" x="608" y="10" width="422" height="600" rx="7"/>
+  <text class="heading runtime-title" x="25" y="38">(a) Confidence-gated execution</text>
+  <text class="heading synthesis-title" x="625" y="38">(b) Skill adaptation and synthesis</text>
+  <path class="rule" d="M25 48H575 M625 48H1013"/>
+
+  <g id="task-execution">
+    <g class="center">
+      <rect class="node" x="157" y="64" width="245" height="43" rx="5"/>
+      <text class="title" x="279.5" y="92">Goal + observation</text>
+
+      <rect class="router" x="157" y="131" width="245" height="68" rx="5"/>
+      <text class="title" x="279.5" y="158">Jev · System One</text>
+      <text class="detail" x="279.5" y="182">Choice, confidence, probabilities</text>
+
+      <rect class="node" x="36" y="140" width="98" height="50" rx="5"/>
+      <text class="title" x="85" y="160">Primitive</text>
+      <text class="title" x="85" y="181">actions</text>
+
+      <rect class="library" x="416" y="113" width="156" height="100" rx="5"/>
+      <text class="title" x="494" y="138">Skill library</text>
+      <text class="detail" x="494" y="161">Name · description</text>
+      <text class="detail" x="494" y="181">Skill body</text>
+      <text class="detail" x="494" y="201">Source environment</text>
+
+      <rect class="gate" x="157" y="225" width="245" height="71" rx="5"/>
+      <text class="title runtime-title" x="279.5" y="254">Skill call gate</text>
+      <text class="detail" x="279.5" y="277">Native confidence c · threshold τ</text>
+    </g>
+
+    <g id="skill-executor">
+      <rect class="executor" x="148" y="367" width="417" height="126" rx="6"/>
+      <text class="title runtime-title" x="163" y="392">Skill executor</text>
+      <text class="detail end" x="550" y="392">Multi-step execution</text>
+      <g class="center">
+        <rect class="node" x="163" y="409" width="163" height="68" rx="5"/>
+        <text class="title" x="244.5" y="439">Local execution</text>
+        <text class="detail" x="244.5" y="460">Run code or tools</text>
+
+        <rect class="node" x="383" y="409" width="167" height="68" rx="5"/>
+        <text class="title" x="466.5" y="439">Semantic choice</text>
+        <text class="detail" x="466.5" y="460">Fast model if needed</text>
+
+        <path class="wire arrow optional" d="M326 434H383"/>
+        <text class="label" x="354.5" y="427">Query</text>
+        <path class="wire arrow optional" d="M383 451H326"/>
+        <text class="label" x="354.5" y="470">Result</text>
+      </g>
+    </g>
+
+    <rect class="node" x="148" y="552" width="417" height="42" rx="5"/>
+    <text class="title center" x="356.5" y="579">Environment</text>
+
+    <path class="wire arrow" d="M279.5 107V131"/>
+    <path class="wire arrow" d="M157 165H134"/>
+    <path class="wire arrow" d="M416 165H402"/>
+    <path class="wire arrow" d="M279.5 199V225"/>
+    <path class="wire arrow" d="M279.5 296V367"/>
+    <text class="label" x="290" y="334">c ≥ τ · call skill</text>
+    <path class="wire arrow" d="M181 367V326H143V209H181V199"/>
+    <text class="label" x="154" y="317">Done / blocked</text>
+    <path class="wire arrow" d="M85 190V567H148"/>
+    <path class="wire arrow" d="M148 583H22V86H157"/>
+    <text class="label center" x="88" y="78">New observation</text>
+    <path class="wire arrow" d="M244.5 493V552"/>
+    <text class="label" x="254" y="528">Actions</text>
+    <path class="wire arrow" d="M466.5 552V493"/>
+    <text class="label end" x="457" y="528">Observations</text>
+  </g>
+
+  <g id="skill-acquisition">
+    <g class="center">
+      <rect class="node" x="630" y="123" width="198" height="92" rx="5"/>
+      <text class="title" x="729" y="147">Adaptation request</text>
+      <text class="detail" x="729" y="168">Top-ranked skill</text>
+      <text class="detail" x="729" y="187">Source environment</text>
+      <text class="detail" x="729" y="206">Current task context</text>
+
+      <rect class="node" x="842" y="123" width="166" height="92" rx="5"/>
+      <text class="title" x="925" y="147">New skill request</text>
+      <text class="detail" x="925" y="175">Current goal</text>
+      <text class="detail" x="925" y="195">+ observation</text>
+
+      <rect class="generator" x="735" y="268" width="167" height="56" rx="5"/>
+      <text class="title" x="818.5" y="292">Slow LLM</text>
+      <text class="detail" x="818.5" y="313">Revise or synthesize</text>
+
+      <rect class="node" x="649" y="374" width="151" height="58" rx="5"/>
+      <text class="title" x="724.5" y="398">Candidate skill</text>
+      <text class="detail" x="724.5" y="420">Code + decisions</text>
+
+      <rect class="node" x="834" y="374" width="174" height="58" rx="5"/>
+      <text class="title" x="921" y="398">Test scenarios</text>
+      <text class="detail" x="921" y="420">Existing env. rules</text>
+
+      <rect class="node" x="714" y="481" width="213" height="69" rx="5"/>
+      <text class="title" x="820.5" y="505">Execution-based tests</text>
+      <text class="detail" x="820.5" y="525">Prior and current scenarios</text>
+      <text class="detail" x="820.5" y="544">New variants · fixed checks</text>
+    </g>
+
+    <path class="wire arrow" d="M729 215V241H786V268"/>
+    <path class="wire arrow" d="M925 215V241H851V268"/>
+    <path class="wire" d="M818.5 324V349"/>
+    <path class="wire arrow" d="M818.5 349H724.5V374"/>
+    <path class="wire arrow" d="M818.5 349H921V374"/>
+    <path class="wire arrow" d="M724.5 432V454H751V481"/>
+    <path class="wire arrow" d="M921 432V454H890V481"/>
+    <path class="wire fail" d="M714 526H632V296H735"/>
+    <text class="label fail-label center" x="674" y="517">Fail · trace</text>
+  </g>
+
+  <g id="cross-panel-flows">
+    <path class="wire arrow" d="M402 247H581V95H925V123"/>
+    <text class="label" x="415" y="239">Gap selected</text>
+    <path class="wire arrow" d="M402 278H603V164H630"/>
+    <text class="label" x="415" y="270">Skill selected · c &lt; τ</text>
+    <path class="wire pass" d="M820.5 550V575H1019V75H494V113"/>
+    <text class="label pass-label center" x="805" y="67">Pass · register skill</text>
+  </g>
+</svg>

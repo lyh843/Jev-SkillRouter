@@ -1,0 +1,63 @@
+日期 2026-11-29，Python 3.13.12。
+以下按输出出现的顺序记录，保留退出状态。
+
+$ python -m examples.gridworld
+first encounter: 1 move, waiting, 1 synthesis request
+replay passed: registered reach_bridge_row
+held-out map, basic actions only: stopped after 1 move
+held-out map: reached goal in 8 moves, 2 policy steps, 0 new requests
+direct map: reached goal in 4 moves, 0 policy steps
+exit 0
+
+$ python -m examples.gridworld --live
+Fast model failed. Continuing the episode with local selection.
+FAST model returned HTTP 502
+first encounter: 1 move, waiting, 1 synthesis request
+slow model proposed an action table in 3.06s
+replay passed: registered reach_bridge_row
+held-out map, basic actions only: stopped after 1 move
+held-out map: reached goal in 8 moves, 2 policy steps, 0 new requests
+direct map: reached goal in 4 moves, 0 policy steps
+exit 1
+
+$ python -m examples.gridworld --live
+Fast model failed. Continuing the episode with local selection.
+FAST model returned HTTP 502
+first encounter: 1 move, waiting, 1 synthesis request
+slow model proposed an action table in 2.27s
+replay passed: registered reach_bridge_row
+held-out map, basic actions only: stopped after 1 move
+held-out map: reached goal in 8 moves, 2 policy steps, 0 new requests
+direct map: reached goal in 4 moves, 0 policy steps
+exit 1
+
+2026-11-30 直接复测。使用 .env 中 FAST_LLM_* 初始化配置的 Jev 客户端，只要求返回 JSON 对象 {"status": "ok"}。
+Jev smoke test: FAST model returned HTTP 502 (9.89s)
+exit 1
+
+2026-11-30 再次复测。
+标准请求 HTTP 502 (9.88s)
+限制 max_tokens=16 的请求 HTTP 502 (9.87s)
+同一 API 的 GET /models HTTP 200 (0.29s)，响应没有标准的 data 列表
+流式请求 HTTP 502 (9.89s)
+
+2026-11-30 用当前 .env 复测。
+GET /models HTTP 200，返回标准模型列表，包含已配置的 Jev ID
+POST /chat/completions HTTP 400 (0.23s)，服务提示该模型需使用其他 API 路径
+POST /responses HTTP 404
+POST /completions HTTP 200，响应体报模型 ID 无效
+POST /embeddings HTTP 503，响应体报当前分组无可用渠道
+POST /rerank HTTP 200，响应体报 API name not exist
+POST /messages HTTP 502
+查询 OpenAPI 文档未获得可用的路由定义
+
+2026-11-30 复测当前版本和 Jev 1.13.0
+当前配置的 Jev 调用 POST /chat/completions 返回 HTTP 400 (0.22s)
+模型列表有唯一的 Jev 1.13.0 条目，测试时临时指定其模型 ID
+Jev 1.13.0 调用 POST /chat/completions 返回 HTTP 400 (0.27s)
+再次调用 POST /chat/completions 返回 HTTP 400 (0.24s)，服务提示需使用其他 API 路径
+POST /responses HTTP 404
+POST /completions HTTP 200，响应体报模型 ID 无效
+POST /messages HTTP 502，响应体报 request failed
+POST /embeddings HTTP 503，响应体报当前分组无可用渠道
+POST /rerank HTTP 200，响应体报 API name not exist

@@ -1,0 +1,24 @@
+{
+  "task": "GetWarrantyExpirationDateTask",
+  "level": 2,
+  "seed": 42,
+  "hybrid": true,
+  "stage": "submit",
+  "reward": 1,
+  "terminated": true,
+  "field": "warranty_expiration",
+  "execution": "done",
+  "steps": 2,
+  "judgment_calls": 1,
+  "confidence": [
+    1
+  ],
+  "judgment_usage": [
+    {
+      "input_tokens": 354,
+      "output_tokens": 52
+    }
+  ],
+  "seconds": 72.80037211599847,
+  "success": true
+}

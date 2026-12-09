@@ -1,0 +1,201 @@
+{
+  "mode": "real synthesis with explicit injected gap",
+  "cases": [
+    {
+      "case": "gap_0",
+      "fallback_injected": "gap",
+      "final_library": [
+        "cross_river"
+      ],
+      "branch": "synthesize",
+      "reason": "explicit_gap",
+      "selection": {
+        "choice": "gap",
+        "confidence": null,
+        "probabilities": null,
+        "usage": null,
+        "model": null
+      },
+      "slow_calls": 1,
+      "slow_seconds": 25.286438349998207,
+      "replay_seconds": 0.0,
+      "slow_usage": [
+        null
+      ],
+      "replay": [],
+      "accepted_revision": false,
+      "success": false,
+      "status": "model_error",
+      "error": "SLOW model could not be reached or timed out",
+      "seconds_after_route": 25.286505053998553
+    },
+    {
+      "case": "gap_1",
+      "fallback_injected": "gap",
+      "final_library": [
+        "cross_river"
+      ],
+      "branch": "synthesize",
+      "reason": "explicit_gap",
+      "selection": {
+        "choice": "gap",
+        "confidence": null,
+        "probabilities": null,
+        "usage": null,
+        "model": null
+      },
+      "slow_calls": 2,
+      "slow_seconds": 48.47561933999532,
+      "replay_seconds": 0.00010553400352364406,
+      "slow_usage": [
+        {
+          "input_tokens": 170,
+          "output_tokens": 3420,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 170,
+          "reasoning_tokens": 3393
+        },
+        null
+      ],
+      "replay": [
+        [
+          {
+            "case": "current",
+            "passed": false,
+            "input": {
+              "goal": [
+                0,
+                0
+              ],
+              "observation": {
+                "tiles": [
+                  "G.......~S..",
+                  "........~...",
+                  "........O...",
+                  "........~..."
+                ],
+                "position": [
+                  9,
+                  0
+                ]
+              }
+            },
+            "success": false,
+            "status": "illegal_action",
+            "position": [
+              9,
+              0
+            ],
+            "skill_steps": []
+          },
+          {
+            "case": "variant",
+            "passed": false,
+            "input": {
+              "goal": [
+                11,
+                0
+              ],
+              "observation": {
+                "tiles": [
+                  "..S~.......G",
+                  "...~........",
+                  "...O........",
+                  "...~........"
+                ],
+                "position": [
+                  2,
+                  0
+                ]
+              }
+            },
+            "success": false,
+            "status": "illegal_action",
+            "position": [
+              2,
+              0
+            ],
+            "skill_steps": []
+          },
+          {
+            "case": "negative",
+            "passed": true,
+            "input": {
+              "goal": [
+                6,
+                1
+              ],
+              "observation": {
+                "tiles": [
+                  "..O....",
+                  "S.....G",
+                  "...~..."
+                ],
+                "position": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "success": true,
+            "status": "basic",
+            "position": [
+              6,
+              1
+            ],
+            "skill_steps": [],
+            "basic_steps": [
+              [
+                "RIGHT",
+                [
+                  1,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  5,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  6,
+                  1
+                ]
+              ]
+            ]
+          }
+        ]
+      ],
+      "accepted_revision": false,
+      "success": false,
+      "status": "model_error",
+      "error": "SLOW model could not be reached or timed out",
+      "seconds_after_route": 48.475776471001154
+    }
+  ]
+}

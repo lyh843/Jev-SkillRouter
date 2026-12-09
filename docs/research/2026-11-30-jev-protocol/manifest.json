@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "python": "3.13.12",
+  "base_git_commit": "3a584aed7663b9bd9889fd27b5bbf199b5704deb",
+  "source_state": "working tree, including uncommitted source files",
+  "sha256": {
+    "examples/gridworld.py": "45abe3ad40defc2e3d3d311d3ebe823b1c5f8b541f712df6d21597f946bbc252",
+    "examples/todo_study.py": "9828b11256096708af10750b4a5b2672b62796256f6bcd10d93141614309c34e",
+    "tests/test_llm.py": "ec835b50a1c761ea756566e662e588c5dbda5b3f743aa9401cb1f19cc8dab1b7",
+    "skill_router/__init__.py": "f55eeba5c2394deb90f63d0a6281628c477d506b720fe669df053f2f163dedf5",
+    "skill_router/llm.py": "229dca62262e1f931e376397b7802e624b9d5e2b12a097cdb12a4fe100ddefb4",
+    "skill_router/policy.py": "21d0b0d7a1f41cd7499d9d4650789b01027415a64a14a9994c38fe853f69cb74",
+    "skill_router/router.py": "f679b5e7f7b0c03035fc0224bd17d996c822cc1899abe3c51f4041f1e548969e",
+    "skill_router/synthesis.py": "053620ec4152df5a8d1f934aa1e68cd2b76bf6a90bbe8492691eb6c3c2136f42",
+    "docs/research/2026-11-30-jev-protocol/README.md": "1f1e3722a0292d60b589ab9b66122f9793da6e205eef70a9534f44132f7d4cbf",
+    "docs/research/2026-11-30-jev-protocol/comparison.json": "824e5366077715cb5b19fae4147df43ee4b6cee3adf12a9bef8e81c58560c379",
+    "docs/research/2026-11-30-jev-protocol/gridworld-live.txt": "30218eec817cb19d4bc2e44480fb1983dd9ce61b8f8d9e170bf9ab19bf4eefb4",
+    "docs/research/2026-11-30-jev-protocol/jev-1.13.0.json": "0cf4add91f44ee1601c17e04fb239e4c8e2038fac916263b362f969186ffeef0",
+    "docs/research/2026-11-30-jev-protocol/offline.json": "9b361cb69288ed014c46f5618647e3399adcc988ecd348fbba089ba926fa3de3",
+    "docs/research/2026-11-30-jev-protocol/protocol-checks.json": "0baebd65052ce94196c7f7659a1a1b47904cfee0333c6b63f6e91d9a1c80a290"
+  },
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m examples.gridworld",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m examples.gridworld --live",
+      "exit_code": 0,
+      "artifact": "gridworld-live.txt"
+    },
+    {
+      "command": "python -m examples.todo_study",
+      "exit_code": 0,
+      "artifact": "offline.json"
+    },
+    {
+      "command": "python -m examples.todo_study --model BOTH",
+      "exit_code": 0,
+      "artifact": "comparison.json"
+    },
+    {
+      "command": "routing_study and workflow_study using the catalogued Jev 1.13.0 model ID",
+      "exit_code": 0,
+      "artifact": "jev-1.13.0.json"
+    }
+  ]
+}

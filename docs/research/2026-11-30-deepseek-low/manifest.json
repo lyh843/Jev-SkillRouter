@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "python": "3.13.12",
+  "base_git_commit": "3a584aed7663b9bd9889fd27b5bbf199b5704deb",
+  "source_state": "working tree including uncommitted files",
+  "sha256": {
+    "skill_router/llm.py": "3ba01d88f2f341e55004bcd2a43a3ea2eecd17d12642642d40f57752a6398a81",
+    "examples/todo_study.py": "fd6ac2026e04d41d67533c8f1b7c183a43f218c9ff0eb2061ba0c7aeffbaf263",
+    "examples/deepseek_routing.py": "188ee4561ef05e3eecb63f469c2a3cbefef37d2dd1a0af1ef368d4afe18cd2c0",
+    "examples/gridworld.py": "45abe3ad40defc2e3d3d311d3ebe823b1c5f8b541f712df6d21597f946bbc252",
+    "tests/test_llm.py": "2821d6be62741082b5c08e584f5cb453a141d730bd127a649d0fa2df5f9852b5",
+    "docs/research/2026-11-30-deepseek-low/README.md": "f2efd7ea85f5406a180557096ac9cf4535501be98e8c27aa141411e8c7697a48",
+    "docs/research/2026-11-30-deepseek-low/gridworld-live.txt": "2514dc5b5927f2a84e99f80b883455d5c9f9bb03d3ce9d88b0e35c204409d978",
+    "docs/research/2026-11-30-deepseek-low/routing.json": "1672c6328429245a20e39f7b4f35b63c8a650f042721b5b5f168192439ca729f",
+    "docs/research/2026-11-30-deepseek-low/summary.json": "69f9928cedb8bae1e872b0e79c96f22117420a35530c58548d22ae48b68068f0"
+  },
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "groups_passed": 5
+    },
+    {
+      "command": "python -m examples.gridworld",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m examples.gridworld --live",
+      "exit_code": 0,
+      "artifact": "gridworld-live.txt"
+    },
+    {
+      "command": "python -m examples.deepseek_routing",
+      "exit_code": 0,
+      "artifact": "routing.json"
+    },
+    {
+      "command": "python -m examples.todo_study",
+      "exit_code": 0,
+      "result": "same offline outcomes as previous archive excluding timings"
+    }
+  ]
+}

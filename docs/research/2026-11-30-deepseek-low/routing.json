@@ -1,0 +1,6742 @@
+{
+  "python": "3.13.12",
+  "model": "deepseek-flash",
+  "model_tier": "SLOW",
+  "request_settings": {
+    "low": {
+      "reasoning_effort": "low"
+    },
+    "high": {
+      "reasoning_effort": "high"
+    }
+  },
+  "timeout_seconds": 15,
+  "runs": [
+    {
+      "round": 1,
+      "order": [
+        "low",
+        "high"
+      ],
+      "started_unix": 1795971095.5334368,
+      "routing": [
+        {
+          "case": "fork_1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 25871,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 50324,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 89295,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 98282,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3685495437,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3685521873,
+          "model_calls": 1,
+          "model_ns": 3685471096,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 465,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 456
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 6824748319,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 6824782704,
+          "model_calls": 1,
+          "model_ns": 6824717954,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 1120,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 1111
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 18608,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 33116,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 36084,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 43203,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3812929443,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3812957670,
+          "model_calls": 1,
+          "model_ns": 3812907319,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 555,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 546
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3620802735,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3620830707,
+          "model_calls": 1,
+          "model_ns": 3620777589,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 571,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 562
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 16058,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 35126,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 31011,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 35742,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 2935820525,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2935849758,
+          "model_calls": 1,
+          "model_ns": 2935798858,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 514,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 505
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 5503431662,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 5503461118,
+          "model_calls": 1,
+          "model_ns": 5503402346,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 868,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 859
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 14961,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 26951,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 30735,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 35301,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 3033382272,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3033411807,
+          "model_calls": 1,
+          "model_ns": 3033362316,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 475,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 466
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 4496443845,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4496471239,
+          "model_calls": 1,
+          "model_ns": 4496418298,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 784,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 775
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 15726,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 24461,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 24816,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 33198,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2444231333,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2444246725,
+          "model_calls": 1,
+          "model_ns": 2444208079,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 356,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 350
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 1783762294,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 1783777914,
+          "model_calls": 1,
+          "model_ns": 1783729548,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 237,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 231
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 15529,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 23385,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 27013,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 35763,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2479190872,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2479207238,
+          "model_calls": 1,
+          "model_ns": 2479163638,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 315,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 309
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2207065469,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2207084227,
+          "model_calls": 1,
+          "model_ns": 2207028487,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 295,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 289
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "gap_north",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 11691,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 14448,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 4601,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 14601,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3678,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4898,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3585,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4612,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3300,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4307,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3032,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3887,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2807,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3589,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2851,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3618,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "order": [
+        "high",
+        "low"
+      ],
+      "started_unix": 1795971141.9294517,
+      "routing": [
+        {
+          "case": "fork_1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 18075,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 32929,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 37348,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 42207,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3170856037,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3170883018,
+          "model_calls": 1,
+          "model_ns": 3170834646,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 494,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 485
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2200877408,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2200904734,
+          "model_calls": 1,
+          "model_ns": 2200851353,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 348,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 339
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 13053,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 23947,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 28257,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 32789,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2627017565,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2627045069,
+          "model_calls": 1,
+          "model_ns": 2626998679,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 308,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 299
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3731011775,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3731038553,
+          "model_calls": 1,
+          "model_ns": 3730987302,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 457,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 447
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 15126,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 26865,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 37659,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 41772,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 6061336428,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 6061365393,
+          "model_calls": 1,
+          "model_ns": 6061315281,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 992,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 983
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 2235886468,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2235912930,
+          "model_calls": 1,
+          "model_ns": 2235859166,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 347,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 338
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 13202,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 32924,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 59200,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 72090,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 2726839507,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2726867978,
+          "model_calls": 1,
+          "model_ns": 2726820360,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 501,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 492
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 3403467728,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3403495018,
+          "model_calls": 1,
+          "model_ns": 3403444689,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 550,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 541
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 13198,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 21602,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 23641,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 31792,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2606406457,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2606422460,
+          "model_calls": 1,
+          "model_ns": 2606383639,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 385,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 379
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 1555099309,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 1555114983,
+          "model_calls": 1,
+          "model_ns": 1555065747,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 176,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 169
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 15931,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 37866,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 30576,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 39593,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2052872853,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2052888439,
+          "model_calls": 1,
+          "model_ns": 2052848959,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 326,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 320
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2146061514,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2146077440,
+          "model_calls": 1,
+          "model_ns": 2146027551,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 321,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 315
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "gap_north",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 6997,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 9349,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3345,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 5157,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2840,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3644,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2597,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3452,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2658,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3505,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2512,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3204,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2273,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2922,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2306,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2882,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "order": [
+        "low",
+        "high"
+      ],
+      "started_unix": 1795971178.2276034,
+      "routing": [
+        {
+          "case": "fork_1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 13861,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 25962,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 29514,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 41136,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2843006907,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2843033405,
+          "model_calls": 1,
+          "model_ns": 2842986938,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 417,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 408
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "..=.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 3511100542,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3511129481,
+          "model_calls": 1,
+          "model_ns": 3511074432,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 555,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 546
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 13308,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 24709,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 30110,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 34200,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2725476128,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2725503888,
+          "model_calls": 1,
+          "model_ns": 2725457799,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 321,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 311
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 4125947892,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4125975243,
+          "model_calls": 1,
+          "model_ns": 4125925140,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 589,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 580
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 15179,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 27138,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 29967,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 34280,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 4821816355,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4821843559,
+          "model_calls": 1,
+          "model_ns": 4821790723,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 805,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 796
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..~..",
+            "G.~.S",
+            "..=.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 5798877342,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                2
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                2
+              ],
+              "action": "UP",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 5798905361,
+          "model_calls": 1,
+          "model_ns": 5798851291,
+          "offered": {
+            "reach_bridge_row": [
+              "DOWN",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "UP",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 1042,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 1033
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "jev_proxy",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 13103,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 24161,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "description_similarity",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 30498,
+          "status": "no_action",
+          "choice": "river_detour",
+          "correct": false,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "DOWN",
+              "policy": "river_detour"
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 34919,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_low",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 3688655819,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3688683180,
+          "model_calls": 1,
+          "model_ns": 3688637386,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 578,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 569
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "fork_-1_-1",
+          "method": "generic_llm_high",
+          "expected": "reach_bridge_row",
+          "tiles": [
+            "..=..",
+            "G.~.S",
+            "..~.."
+          ],
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "route_ns": 4435118506,
+          "status": "goal",
+          "choice": "reach_bridge_row",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "UP",
+              "policy": "reach_bridge_row"
+            },
+            {
+              "position": [
+                3,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                0
+              ],
+              "action": "LEFT",
+              "policy": null
+            },
+            {
+              "position": [
+                0,
+                0
+              ],
+              "action": "DOWN",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4435146482,
+          "model_calls": 1,
+          "model_ns": 4435093705,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "gap": [
+              null,
+              "report a gap when no option can advance"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 253,
+              "output_tokens": 783,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 253,
+              "reasoning_tokens": 774
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 13712,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 22337,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 22944,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 31196,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2597461050,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2597479820,
+          "model_calls": 1,
+          "model_ns": 2597436435,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 367,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 361
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "direct",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..~..",
+            "S.=.G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2350947562,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2350963075,
+          "model_calls": 1,
+          "model_ns": 2350912680,
+          "offered": {
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 210,
+              "output_tokens": 295,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 210,
+              "reasoning_tokens": 289
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "jev_proxy",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 15909,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 23803,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "description_similarity",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 27261,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 43584,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_low",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 1442863656,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 1442878957,
+          "model_calls": 1,
+          "model_ns": 1442838198,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 185,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 179
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "bypass",
+          "method": "generic_llm_high",
+          "expected": "basic",
+          "tiles": [
+            "..=..",
+            "S...G",
+            "..~.."
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2224250819,
+          "status": "goal",
+          "choice": "basic",
+          "correct": true,
+          "gaps": 0,
+          "trace": [
+            {
+              "position": [
+                0,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "action": "RIGHT",
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2224267324,
+          "model_calls": 1,
+          "model_ns": 2224215632,
+          "offered": {
+            "reach_bridge_row": [
+              "UP",
+              "reach the bridge row before crossing"
+            ],
+            "river_detour": [
+              "DOWN",
+              "detour around the blocked river"
+            ],
+            "basic": [
+              "RIGHT",
+              "walk directly toward the goal"
+            ]
+          },
+          "model_result": {
+            "confidence": null,
+            "probabilities": null,
+            "usage": {
+              "input_tokens": 240,
+              "output_tokens": 304,
+              "prompt_cache_hit_tokens": 0,
+              "prompt_cache_miss_tokens": 240,
+              "reasoning_tokens": 298
+            },
+            "model": null
+          }
+        },
+        {
+          "case": "gap_north",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 7744,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 10007,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2903,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 4009,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2456,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3203,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_north",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            ".....",
+            "S.~.G",
+            "..~.."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2249,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3009,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "jev_proxy",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2473,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3226,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "description_similarity",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2617,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 3252,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_low",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2094,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 2695,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        },
+        {
+          "case": "gap_south",
+          "method": "generic_llm_high",
+          "expected": "gap",
+          "tiles": [
+            "..~..",
+            "S.~.G",
+            "....."
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "route_ns": 2353,
+          "status": "no_action",
+          "choice": "gap",
+          "correct": true,
+          "gaps": 1,
+          "trace": [
+            {
+              "position": [
+                1,
+                1
+              ],
+              "action": null,
+              "policy": null
+            }
+          ],
+          "end_to_end_ns": 10762,
+          "model_calls": 0,
+          "model_ns": 0,
+          "offered": {}
+        }
+      ]
+    }
+  ]
+}

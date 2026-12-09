@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+/.env
+/temp/instances.json
+/temp/instances.json:Zone.Identifier
+/temp/instances_v2.json
+/temp/instances_v2.json:Zone.Identifier

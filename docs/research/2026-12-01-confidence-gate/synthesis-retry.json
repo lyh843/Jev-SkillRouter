@@ -1,0 +1,808 @@
+{
+  "mode": "explicit injected gap, clarified direction convention",
+  "cases": [
+    {
+      "case": "gap_0",
+      "injected_choice": "gap",
+      "final_library": [
+        "cross_river",
+        "cross_opening"
+      ],
+      "branch": "synthesize",
+      "reason": "explicit_gap",
+      "selection": {
+        "choice": "gap",
+        "confidence": null,
+        "probabilities": null,
+        "usage": null,
+        "model": null
+      },
+      "slow_calls": 1,
+      "slow_seconds": 7.834760911006015,
+      "replay_seconds": 0.00016256699746008962,
+      "slow_usage": [
+        {
+          "input_tokens": 201,
+          "output_tokens": 1191,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 201,
+          "reasoning_tokens": 1164
+        }
+      ],
+      "replay": [
+        [
+          {
+            "case": "current",
+            "passed": true,
+            "input": {
+              "goal": [
+                9,
+                2
+              ],
+              "observation": {
+                "tiles": [
+                  "......O...",
+                  "......~...",
+                  ".....S~..G",
+                  "......~..."
+                ],
+                "position": [
+                  5,
+                  2
+                ]
+              }
+            },
+            "success": true,
+            "status": "done",
+            "position": [
+              9,
+              2
+            ],
+            "skill_steps": [
+              [
+                "UP",
+                [
+                  5,
+                  1
+                ]
+              ],
+              [
+                "UP",
+                [
+                  5,
+                  0
+                ]
+              ]
+            ],
+            "basic_steps": [
+              [
+                "RIGHT",
+                [
+                  6,
+                  0
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  7,
+                  0
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  8,
+                  0
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  9,
+                  0
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  9,
+                  1
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  9,
+                  2
+                ]
+              ]
+            ]
+          },
+          {
+            "case": "variant",
+            "passed": true,
+            "input": {
+              "goal": [
+                0,
+                2
+              ],
+              "observation": {
+                "tiles": [
+                  "...O......",
+                  "...~......",
+                  "G..~S.....",
+                  "...~......"
+                ],
+                "position": [
+                  4,
+                  2
+                ]
+              }
+            },
+            "success": true,
+            "status": "done",
+            "position": [
+              0,
+              2
+            ],
+            "skill_steps": [
+              [
+                "UP",
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                "UP",
+                [
+                  4,
+                  0
+                ]
+              ]
+            ],
+            "basic_steps": [
+              [
+                "LEFT",
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  2,
+                  0
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  0,
+                  0
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  0,
+                  2
+                ]
+              ]
+            ]
+          },
+          {
+            "case": "negative",
+            "passed": true,
+            "input": {
+              "goal": [
+                6,
+                1
+              ],
+              "observation": {
+                "tiles": [
+                  "..O....",
+                  "S.....G",
+                  "...~..."
+                ],
+                "position": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "success": true,
+            "status": "basic",
+            "position": [
+              6,
+              1
+            ],
+            "skill_steps": [],
+            "basic_steps": [
+              [
+                "RIGHT",
+                [
+                  1,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  5,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  6,
+                  1
+                ]
+              ]
+            ]
+          }
+        ]
+      ],
+      "accepted_revision": true,
+      "success": true,
+      "status": "done",
+      "position": [
+        9,
+        2
+      ],
+      "skill_steps": [
+        [
+          "UP",
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          "UP",
+          [
+            5,
+            0
+          ]
+        ]
+      ],
+      "basic_steps": [
+        [
+          "RIGHT",
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          "RIGHT",
+          [
+            7,
+            0
+          ]
+        ],
+        [
+          "RIGHT",
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          "RIGHT",
+          [
+            9,
+            0
+          ]
+        ],
+        [
+          "DOWN",
+          [
+            9,
+            1
+          ]
+        ],
+        [
+          "DOWN",
+          [
+            9,
+            2
+          ]
+        ]
+      ],
+      "seconds_after_route": 7.835003232001327
+    },
+    {
+      "case": "gap_1",
+      "injected_choice": "gap",
+      "final_library": [
+        "cross_river",
+        "cross_opening"
+      ],
+      "branch": "synthesize",
+      "reason": "explicit_gap",
+      "selection": {
+        "choice": "gap",
+        "confidence": null,
+        "probabilities": null,
+        "usage": null,
+        "model": null
+      },
+      "slow_calls": 1,
+      "slow_seconds": 13.322291341995879,
+      "replay_seconds": 0.00017828200361691415,
+      "slow_usage": [
+        {
+          "input_tokens": 201,
+          "output_tokens": 1931,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 201,
+          "reasoning_tokens": 1904
+        }
+      ],
+      "replay": [
+        [
+          {
+            "case": "current",
+            "passed": true,
+            "input": {
+              "goal": [
+                0,
+                0
+              ],
+              "observation": {
+                "tiles": [
+                  "G.......~S..",
+                  "........~...",
+                  "........O...",
+                  "........~..."
+                ],
+                "position": [
+                  9,
+                  0
+                ]
+              }
+            },
+            "success": true,
+            "status": "done",
+            "position": [
+              0,
+              0
+            ],
+            "skill_steps": [
+              [
+                "DOWN",
+                [
+                  9,
+                  1
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  9,
+                  2
+                ]
+              ]
+            ],
+            "basic_steps": [
+              [
+                "LEFT",
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  3,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  2,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                "LEFT",
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                "UP",
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                "UP",
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "case": "variant",
+            "passed": true,
+            "input": {
+              "goal": [
+                11,
+                0
+              ],
+              "observation": {
+                "tiles": [
+                  "..S~.......G",
+                  "...~........",
+                  "...O........",
+                  "...~........"
+                ],
+                "position": [
+                  2,
+                  0
+                ]
+              }
+            },
+            "success": true,
+            "status": "done",
+            "position": [
+              11,
+              0
+            ],
+            "skill_steps": [
+              [
+                "DOWN",
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                "DOWN",
+                [
+                  2,
+                  2
+                ]
+              ]
+            ],
+            "basic_steps": [
+              [
+                "RIGHT",
+                [
+                  3,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  5,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  6,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  7,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  8,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  9,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  10,
+                  2
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  11,
+                  2
+                ]
+              ],
+              [
+                "UP",
+                [
+                  11,
+                  1
+                ]
+              ],
+              [
+                "UP",
+                [
+                  11,
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "case": "negative",
+            "passed": true,
+            "input": {
+              "goal": [
+                6,
+                1
+              ],
+              "observation": {
+                "tiles": [
+                  "..O....",
+                  "S.....G",
+                  "...~..."
+                ],
+                "position": [
+                  0,
+                  1
+                ]
+              }
+            },
+            "success": true,
+            "status": "basic",
+            "position": [
+              6,
+              1
+            ],
+            "skill_steps": [],
+            "basic_steps": [
+              [
+                "RIGHT",
+                [
+                  1,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  3,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  4,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  5,
+                  1
+                ]
+              ],
+              [
+                "RIGHT",
+                [
+                  6,
+                  1
+                ]
+              ]
+            ]
+          }
+        ]
+      ],
+      "accepted_revision": true,
+      "success": true,
+      "status": "done",
+      "position": [
+        0,
+        0
+      ],
+      "skill_steps": [
+        [
+          "DOWN",
+          [
+            9,
+            1
+          ]
+        ],
+        [
+          "DOWN",
+          [
+            9,
+            2
+          ]
+        ]
+      ],
+      "basic_steps": [
+        [
+          "LEFT",
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            7,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "LEFT",
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          "UP",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          "UP",
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "seconds_after_route": 13.322555138001917
+    }
+  ]
+}

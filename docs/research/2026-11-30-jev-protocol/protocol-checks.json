@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "state": "My running shoes arrived in the wrong size. Can I swap them for a size 10?",
+  "question": {
+    "type": "choice",
+    "instructions": "Which team should handle this request?",
+    "criteria": {
+      "returns": "Exchanges, wrong or damaged items",
+      "shipping": "Delivery status, delays, lost packages",
+      "billing": "Charges, invoices, payment problems"
+    }
+  },
+  "checks": [
+    {
+      "version": "configured",
+      "api_path": "/chat/completions",
+      "http_status": 400,
+      "reason": "model requires another API"
+    },
+    {
+      "version": "configured",
+      "api_path": "/systemone",
+      "http_status": 200,
+      "seconds": 0.61,
+      "answer": {
+        "type": "choice",
+        "choice": "returns",
+        "confidence": 1,
+        "probabilities": {
+          "billing": 0,
+          "returns": 1,
+          "shipping": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 358,
+        "output_tokens": 38
+      }
+    },
+    {
+      "version": "1.13.0",
+      "api_path": "/systemone",
+      "http_status": 200,
+      "seconds": 0.567,
+      "answer": {
+        "type": "choice",
+        "choice": "returns",
+        "confidence": 1,
+        "probabilities": {
+          "billing": 0,
+          "returns": 1,
+          "shipping": 0
+        }
+      },
+      "usage": {
+        "input_tokens": 358,
+        "output_tokens": 38
+      }
+    }
+  ]
+}

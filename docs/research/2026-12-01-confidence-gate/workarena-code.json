@@ -1,0 +1,27 @@
+{
+  "task": "GetWarrantyExpirationDateTask",
+  "level": 2,
+  "seed": 42,
+  "hybrid": false,
+  "trace": [
+    {
+      "action": "filter_hardware",
+      "status": "fields_read"
+    },
+    {
+      "action": "submit_field",
+      "reward": 1
+    }
+  ],
+  "stage": "submit",
+  "reward": 1,
+  "terminated": true,
+  "field": "warranty_expiration",
+  "execution": "done",
+  "steps": 2,
+  "judgment_calls": 0,
+  "confidence": [],
+  "judgment_usage": [],
+  "seconds": 78.78416867700435,
+  "success": true
+}

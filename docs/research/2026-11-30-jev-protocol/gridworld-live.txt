@@ -1,0 +1,7 @@
+first encounter: 1 move, waiting, 1 synthesis request
+slow model proposed an action table in 2.36s
+replay passed: registered reach_bridge_row
+held-out map, basic actions only: stopped after 1 move
+fast model picked basic_action in 0.53s, confidence=0.54
+held-out map: reached goal in 8 moves, 2 policy steps, 0 new requests
+direct map: reached goal in 4 moves, 0 policy steps
